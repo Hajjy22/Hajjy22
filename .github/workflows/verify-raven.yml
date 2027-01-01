@@ -1,0 +1,25 @@
+name: Verify raven with Blood
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Blood
+        run: |
+          curl -fsSL https://blood-lang.org/install.sh -o "$RUNNER_TEMP/blood-install.sh"
+          sh "$RUNNER_TEMP/blood-install.sh"
+          echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
+      - name: Compile and compare the banner
+        run: |
+          blood new ravenbuild
+          cp main.blood ravenbuild/main.blood
+          cd ravenbuild
+          blood run
+          test -s raven.svg
+          test "$(cat raven.svg)" = "$(cat ../raven.svg)"
