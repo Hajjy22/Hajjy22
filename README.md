@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="raven-transparent.gif" width="100%" alt="Raven">
+  <img src="raven.gif" width="100%" alt="Raven">
 </p>
 
 ### Hello, I'm Ismail
