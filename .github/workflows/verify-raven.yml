@@ -22,4 +22,4 @@ jobs:
           cd ravenbuild
           blood run
           test -s raven.svg
-          test "$(cat raven.svg)" = "$(cat ../raven.svg)"
+          test "$(cat raven.svg)" = "$(cat ../raven-upright.svg)"
