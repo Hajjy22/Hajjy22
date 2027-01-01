@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="raven.gif" width="100%" alt="Raven">
+  <img src="raven.svg" width="100%" alt="A blue raven catches a gold star and does a barrel roll">
 </p>
 
 ### Hello, I'm Ismail
@@ -22,7 +22,7 @@ I'm currently learning AI and agentic AI, and exploring new technologies.
 
 **Software & data:** ![C](https://img.shields.io/badge/C-26344A?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-26344A?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-26344A?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-26344A?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-26344A?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-26344A?style=flat&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26344A?style=flat&logo=postgresql&logoColor=white)
 
-**AI tools & protocols:** ![Codex](https://img.shields.io/badge/Codex-26344A?style=flat&logo=openai&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-26344A?style=flat&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-26344A?style=flat&logo=modelcontextprotocol&logoColor=white)
+**AI tools & protocols:** ![Codex](codex.svg) ![Claude Code](https://img.shields.io/badge/Claude%20Code-26344A?style=flat&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-26344A?style=flat&logo=modelcontextprotocol&logoColor=white)
 
 **Tools & embedded:** Vivado, Quartus, STM32, ESP32, FreeRTOS, MQTT
 
