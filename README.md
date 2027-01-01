@@ -1,4 +1,6 @@
-<img src="./mooncatcher.svg" width="100%" alt="A raven catches the moon above the Atlas Mountains, lighting up the five stages of my RISC-V processor." />
+<p align="center">
+  <img src="raven-transparent.gif" width="100%" alt="Raven">
+</p>
 
 ### Hello, I'm Ismail
 
