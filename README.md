@@ -1,26 +1,28 @@
-<img src="images/globe-nodes.gif" width="210" align="right" alt="" />
+<img src="images/raven-banner.webp" width="100%" alt="Blue raven against an orange sun" />
 
-### Hi there 👋
+### Hello, I'm Ismail
 
-I am an Embedded Systems and ASIC/FPGA engineer. My interests sit where digital
-hardware design meets the firmware that runs on it. ✌️
+I'm an Embedded Systems and ASIC/FPGA engineer building digital hardware and the firmware that powers it.
 
-I build RISC-V cores, CNN accelerators and the connected devices they end up in.
-INPT graduate, previously at Siemens EDA.
+My work spans RISC-V cores, CNN accelerators, and connected devices. I'm an INPT graduate and previously worked at Siemens EDA.
+
+I'm currently learning AI and agentic AI, and exploring new technologies.
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072B1?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-hajjy)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ismailhajjy02@gmail.com)
 [![Upwork](https://img.shields.io/badge/-Upwork-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e1c070f92e69e674)
 [![GitHub](https://img.shields.io/github/stars/Hajjy22?affiliations=OWNER&label=Hajjy22%20%E2%98%85&logo=github&color=red&style=flat-square)](https://github.com/Hajjy22)
 
-<br clear="right" />
 
 ### Working with
 
-<img src="images/waves.gif" width="430" alt="" />
+**Hardware & verification:** SystemVerilog, Verilog, VHDL, UVM
 
-SystemVerilog, Verilog, VHDL, UVM, C, C++, Python
-Vivado, Quartus, STM32, ESP32, FreeRTOS, MQTT
+**Software & data:** ![C](https://img.shields.io/badge/C-26344A?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-26344A?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-26344A?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-26344A?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-26344A?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-26344A?style=flat&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26344A?style=flat&logo=postgresql&logoColor=white)
+
+**AI tools & protocols:** ![Codex](https://img.shields.io/badge/Codex-26344A?style=flat&logo=openai&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-26344A?style=flat&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-26344A?style=flat&logo=modelcontextprotocol&logoColor=white)
+
+**Tools & embedded:** Vivado, Quartus, STM32, ESP32, FreeRTOS, MQTT
 
 ### Building
 
@@ -28,10 +30,6 @@ Vivado, Quartus, STM32, ESP32, FreeRTOS, MQTT
 - A CNN accelerator taken through the ASIC flow at 206 MHz
 - I2C master IP for Nios II, verified past 90% functional coverage
 
-<img src="images/pipeline.gif" width="420" alt="" />
-
-### Stats
-
-<img height="145" src="https://github-readme-stats.vercel.app/api?username=Hajjy22&show_icons=true&theme=tokyonight&hide_border=true" />
+### Open to opportunities
 
 Open to full time roles and freelance RTL or embedded work.
