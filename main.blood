@@ -1,0 +1,101 @@
+// Build with blood new ravenbuild, replace its main.blood, then blood run.
+// The tips follow the shoulder with a small phase delay.
+fn point(x: i64, z: i64, offset: i64, lift: i64, tip: i64, sweep: i64) -> str {
+    let arm = if z > 43 { 43 } else { z }
+    let px = x + arm * offset / 43 + z * z * sweep / 9025
+    let py = 0 - (arm * lift + (z - arm) * tip) / 100
+    "${px},${py}"
+}
+
+fn facet_0(offset: i64, lift: i64, tip: i64, sweep: i64) -> str {
+    "${point(22,0, offset, lift, tip, sweep)} ${point(26,21, offset, lift, tip, sweep)} ${point(15,44, offset, lift, tip, sweep)} ${point(-12,72, offset, lift, tip, sweep)} ${point(-59,95, offset, lift, tip, sweep)} ${point(-29,70, offset, lift, tip, sweep)} ${point(-68,86, offset, lift, tip, sweep)} ${point(-37,61, offset, lift, tip, sweep)} ${point(-72,73, offset, lift, tip, sweep)} ${point(-43,51, offset, lift, tip, sweep)} ${point(-70,58, offset, lift, tip, sweep)} ${point(-45,40, offset, lift, tip, sweep)} ${point(-63,42, offset, lift, tip, sweep)} ${point(-38,26, offset, lift, tip, sweep)} ${point(-47,26, offset, lift, tip, sweep)} ${point(-20,5, offset, lift, tip, sweep)} ${point(-5,-3, offset, lift, tip, sweep)}"
+}
+
+fn feather_0(offset: i64, color: str, beat: str) -> str {
+    let p0 = facet_0(offset, 100, 83, 0)
+    let p1 = facet_0(offset, 71, 99, 11)
+    let p2 = facet_0(offset, 0, 56, 24)
+    let p3 = facet_0(offset, -71, -18, 30)
+    let p4 = facet_0(offset, -100, -83, 26)
+    let p5 = facet_0(offset, -71, -99, 14)
+    let p6 = facet_0(offset, 0, -56, 2)
+    let p7 = facet_0(offset, 71, 18, -4)
+    "<polygon fill='${color}' points='${p0}'><animate attributeName='points' dur='${beat}s' repeatCount='indefinite' values='${p0};${p1};${p2};${p3};${p4};${p5};${p6};${p7};${p0}'/></polygon>"
+}
+
+fn facet_1(offset: i64, lift: i64, tip: i64, sweep: i64) -> str {
+    "${point(22,0, offset, lift, tip, sweep)} ${point(26,21, offset, lift, tip, sweep)} ${point(15,44, offset, lift, tip, sweep)} ${point(-12,72, offset, lift, tip, sweep)} ${point(-59,95, offset, lift, tip, sweep)} ${point(-13,67, offset, lift, tip, sweep)} ${point(10,42, offset, lift, tip, sweep)}"
+}
+
+fn feather_1(offset: i64, color: str, beat: str) -> str {
+    let p0 = facet_1(offset, 100, 83, 0)
+    let p1 = facet_1(offset, 71, 99, 11)
+    let p2 = facet_1(offset, 0, 56, 24)
+    let p3 = facet_1(offset, -71, -18, 30)
+    let p4 = facet_1(offset, -100, -83, 26)
+    let p5 = facet_1(offset, -71, -99, 14)
+    let p6 = facet_1(offset, 0, -56, 2)
+    let p7 = facet_1(offset, 71, 18, -4)
+    "<polygon fill='${color}' points='${p0}'><animate attributeName='points' dur='${beat}s' repeatCount='indefinite' values='${p0};${p1};${p2};${p3};${p4};${p5};${p6};${p7};${p0}'/></polygon>"
+}
+
+fn facet_2(offset: i64, lift: i64, tip: i64, sweep: i64) -> str {
+    "${point(21,1, offset, lift, tip, sweep)} ${point(-22,13, offset, lift, tip, sweep)} ${point(-63,42, offset, lift, tip, sweep)} ${point(-24,33, offset, lift, tip, sweep)} ${point(-70,58, offset, lift, tip, sweep)} ${point(-20,40, offset, lift, tip, sweep)} ${point(-72,73, offset, lift, tip, sweep)} ${point(-8,43, offset, lift, tip, sweep)}"
+}
+
+fn feather_2(offset: i64, color: str, beat: str) -> str {
+    let p0 = facet_2(offset, 100, 83, 0)
+    let p1 = facet_2(offset, 71, 99, 11)
+    let p2 = facet_2(offset, 0, 56, 24)
+    let p3 = facet_2(offset, -71, -18, 30)
+    let p4 = facet_2(offset, -100, -83, 26)
+    let p5 = facet_2(offset, -71, -99, 14)
+    let p6 = facet_2(offset, 0, -56, 2)
+    let p7 = facet_2(offset, 71, 18, -4)
+    "<polygon fill='${color}' points='${p0}'><animate attributeName='points' dur='${beat}s' repeatCount='indefinite' values='${p0};${p1};${p2};${p3};${p4};${p5};${p6};${p7};${p0}'/></polygon>"
+}
+
+fn facet_3(offset: i64, lift: i64, tip: i64, sweep: i64) -> str {
+    "${point(22,0, offset, lift, tip, sweep)} ${point(11,42, offset, lift, tip, sweep)} ${point(-29,56, offset, lift, tip, sweep)} ${point(-7,35, offset, lift, tip, sweep)} ${point(-33,37, offset, lift, tip, sweep)}"
+}
+
+fn feather_3(offset: i64, color: str, beat: str) -> str {
+    let p0 = facet_3(offset, 100, 83, 0)
+    let p1 = facet_3(offset, 71, 99, 11)
+    let p2 = facet_3(offset, 0, 56, 24)
+    let p3 = facet_3(offset, -71, -18, 30)
+    let p4 = facet_3(offset, -100, -83, 26)
+    let p5 = facet_3(offset, -71, -99, 14)
+    let p6 = facet_3(offset, 0, -56, 2)
+    let p7 = facet_3(offset, 71, 18, -4)
+    "<polygon fill='${color}' points='${p0}'><animate attributeName='points' dur='${beat}s' repeatCount='indefinite' values='${p0};${p1};${p2};${p3};${p4};${p5};${p6};${p7};${p0}'/></polygon>"
+}
+
+fn back(beat: str) -> str {
+    let f0 = feather_0(24, "#20397b", beat)
+    let f1 = feather_1(24, "#3454a3", beat)
+    let f2 = feather_2(24, "#182f67", beat)
+    let f3 = feather_3(24, "#2c4689", beat)
+    "${f0}${f1}${f2}${f3}"
+}
+
+fn front(beat: str) -> str {
+    let f0 = feather_0(-3, "#3769ec", beat)
+    let f1 = feather_1(-3, "#77baff", beat)
+    let f2 = feather_2(-3, "#2246b1", beat)
+    let f3 = feather_3(-3, "#528fff", beat)
+    "${f0}${f1}${f2}${f3}"
+}
+
+fn raven(beat: str) -> str {
+    let game = "<g fill='#518aff'><animateTransform attributeName='transform' type='translate' dur='1s' repeatCount='indefinite' values='0 0;-115 0'/><animate attributeName='opacity' dur='1s' repeatCount='indefinite' values='0;0.82;0'/><rect x='356' y='111' width='8' height='8'/><rect x='308' y='126' width='5' height='5'/><rect x='268' y='100' width='4' height='4'/></g><g transform='translate(790 96)'><animateTransform attributeName='transform' type='translate' dur='4s' repeatCount='indefinite' keyTimes='0;0.46;0.52;1' values='790 96;569 96;569 96;790 96'/><animate attributeName='opacity' dur='4s' repeatCount='indefinite' keyTimes='0;0.44;0.46;0.94;1' values='1;1;0;0;1'/><path fill='#ffcb46' stroke='#e69719' stroke-width='2' d='M0 -16 5 -5 17 -4 8 4 10 16 0 10 -10 16 -8 4 -17 -4 -5 -5Z'/><path stroke='#64381f' stroke-width='2.5' d='M-3 -3v6M3 -3v6'/></g><g opacity='0'><animate attributeName='opacity' dur='4s' repeatCount='indefinite' keyTimes='0;0.45;0.48;0.63;0.75;1' values='0;0;1;1;0;0'/><animateTransform attributeName='transform' type='translate' dur='4s' repeatCount='indefinite' keyTimes='0;0.45;0.75;1' values='576 90;576 90;595 32;595 32'/><path fill='#ffbf33' stroke='#d88a12' stroke-width='1' d='M0 -3h7v-7h6v7h7v6h-7v7H7V3H0Z M26 -7h4v-5h7V7h5v5H25V7h6V-5h-5Z'/></g>"
+    let torso = "<polygon fill='#294fc8' points='-12,-5 -92,2 -103,14 -83,19 -33,13 6,9'/><polygon fill='#558fff' points='-12,-5 -92,2 -103,14 -75,7'/><polygon fill='#3769ec' points='-62,7 -21,-8 19,-12 37,-22 53,-23 64,-17 81,-14 90,-6 65,-7 46,4 52,5 28,13 5,17 -23,14'/><polygon fill='#88c5ff' points='-3,-9 37,-22 53,-23 64,-17 47,-20 35,-18 19,-9'/><polygon fill='#699dff' points='64,-17 81,-14 90,-6 78,-10 58,-9'/><polygon fill='#142d79' points='-55,8 0,9 42,-5 34,3 65,-7 46,4 52,5 28,13 5,17 -23,14'/><polygon fill='#101b44' points='39,-16 61,-13 49,-8'/><polygon fill='#ffda7a' points='46,-15 56,-13 50,-11'/>"
+    let rear = back(beat)
+    let near = front(beat)
+    "<svg xmlns='http://www.w3.org/2000/svg' width='960' height='260' viewBox='0 -22 960 260'><title>Raven catches a star</title>${game}<g transform='translate(480 108)'><g><animateTransform attributeName='transform' type='rotate' dur='4s' repeatCount='indefinite' keyTimes='0;0.46;0.68;1' values='0;0;-360;-360'/><g><animateTransform attributeName='transform' type='translate' dur='${beat}s' repeatCount='indefinite' values='0 4;0 0;0 -4;0 0;0 4'/>${rear}${torso}${near}</g></g></g></svg>"
+}
+
+pub fn main() needs { std.sys.Fs } fails { std.sys.IoError } {
+    let image = raven("1.333")
+    std.sys.write_text("raven.svg", image)?
+}
