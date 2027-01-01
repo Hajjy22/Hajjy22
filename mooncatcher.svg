@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<title>Mooncatcher • AtlasRV32</title>
+<desc>A cobalt raven catches a crescent above the Atlas Mountains. Five stages of a RISC-V pipeline light up in sequence.</desc>
+<style>
+@keyframes reach{0%,100%{transform:translate(-52px,16px) rotate(-4deg)}25%,38%{transform:translate(0,0)}56%,75%{transform:translate(-42px,-23px) rotate(-3deg)}90%{transform:translate(0,0)}}
+@keyframes carry{0%,38%,90%,100%{transform:translate(0,0)}56%,75%{transform:translate(-42px,-23px) rotate(-3deg)}}
+.bird,.moon{transform-origin:400px 155px;animation:reach 8s ease-in-out infinite}.moon{animation-name:carry}
+@keyframes blink{0%,64%,67%,100%{transform:scaleY(1)}65.5%{transform:scaleY(.06)}}
+.eye{transform-origin:258px 125px;animation:blink 8s infinite}
+@keyframes light{0%,30%,64%,100%{fill:#101438}34%,59%{fill:#fff1ac}}
+.stage{animation:light 8s infinite}
+@keyframes spark{0%,29%{stroke-dashoffset:90;opacity:0}31%{opacity:1}64%{opacity:1}67%,100%{stroke-dashoffset:-760;opacity:0}}
+.spark{animation:spark 8s linear infinite}
+@media(prefers-reduced-motion:reduce){.bird,.moon,.eye,.stage,.spark{animation:none}.spark{opacity:0}}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f33c0c"/><stop offset="1" stop-color="#ff7840"/></linearGradient>
+<filter id="paper"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="star" d="M0 -9Q1 0 7 0Q0 1 0 9Q-1 0 -7 0Q0 -1 0 -9" fill="#fff4ba"/>
+<path id="wire" d="M456 167H520L555 132H1125"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V320H0z"/>
+<g fill="#ffae60" opacity=".56"><circle cx="320" cy="240" r="211"/></g>
+<use href="#star" x="62" y="62"/><use href="#star" x="494" y="50"/><use href="#star" x="646" y="87"/><use href="#star" x="828" y="44"/><use href="#star" x="1070" y="72"/><use href="#star" x="1140" y="205"/><use href="#star" x="566" y="221"/><use href="#star" x="730" y="194"/>
+<path fill="#df4122" d="M0 245L120 183L360 291L535 250L603 265L720 211L765 229L800 220L890 254L973 203L1010 220L1090 183L1200 235V320H0Z"/>
+<path fill="#502349" d="M0 227L58 209L140 268L427 275L504 294L641 244L713 267L820 231L861 245L902 223L956 257L1075 211L1100 223L1200 175V320H0Z"/>
+<path fill="#111438" d="M0 256L94 228L195 282L369 260L487 308L630 281L697 293L809 266L901 285L1006 248L1051 260L1200 217V320H0Z"/>
+<g fill="none" stroke="#121438" stroke-width="3"><use href="#wire"/><path opacity=".55" d="M475 177H525L559 143H580M586 120H556L528 92H482M1090 144H1115L1145 174H1200M1090 120H1121L1161 80H1200"/><use href="#wire" class="spark" stroke="#fff5bc" stroke-width="5" stroke-dasharray="90 900"/></g>
+<g text-anchor="middle" font-family="monospace" font-size="17" font-weight="bold">
+<g transform="translate(610 132)"><rect x="-30" y="-20" width="60" height="40" rx="5" fill="#101438" stroke="#101438" stroke-width="3" class="stage" style="animation-delay:0s"/><text y="6" fill="#ff6834">IF</text></g><g transform="translate(725 132)"><rect x="-30" y="-20" width="60" height="40" rx="5" fill="#101438" stroke="#101438" stroke-width="3" class="stage" style="animation-delay:0.38s"/><text y="6" fill="#ff6834">ID</text></g><g transform="translate(840 132)"><rect x="-30" y="-20" width="60" height="40" rx="5" fill="#101438" stroke="#101438" stroke-width="3" class="stage" style="animation-delay:0.76s"/><text y="6" fill="#ff6834">EX</text></g><g transform="translate(955 132)"><rect x="-30" y="-20" width="60" height="40" rx="5" fill="#101438" stroke="#101438" stroke-width="3" class="stage" style="animation-delay:1.1400000000000001s"/><text y="6" fill="#ff6834">MEM</text></g><g transform="translate(1070 132)"><rect x="-30" y="-20" width="60" height="40" rx="5" fill="#101438" stroke="#101438" stroke-width="3" class="stage" style="animation-delay:1.52s"/><text y="6" fill="#ff6834">WB</text></g>
+</g>
+<g class="moon"><path fill="#fff3ad" d="M400 155A48 48 0 1 1 336 211A41 41 0 0 0 400 155Z"/></g>
+<g class="bird" fill="#090c24">
+<path d="M12 420Q21 323 112 233L64 265Q80 228 130 190L83 207Q113 171 160 149Q92 143 57 174Q77 120 170 125Q105 89 49 120Q91 63 195 101Q159 42 89 56Q155 12 229 79Q269 78 304 109Q395 111 412 164Q392 142 328 168Q272 190 293 227L281 215Q292 245 345 265L322 264Q395 290 443 408Z"/>
+<g fill="#1942c6">
+<path d="M91 54Q160 18 222 83Q191 69 163 59L182 76Q133 43 91 54M52 117Q96 67 191 105L130 96L150 105Q98 90 52 117M60 168Q90 118 165 129L115 138L129 139Q87 141 60 168"/>
+<path d="M107 187Q181 72 265 93L253 86Q284 94 301 116L278 103L286 114Q248 88 186 119L224 112Q172 124 107 187"/>
+<path d="M273 149Q297 140 307 114Q377 115 404 153Q376 133 309 145L342 129Q314 131 273 149"/>
+<path d="M70 256Q124 172 213 143L179 165L224 148Q197 174 125 209L155 184Q114 211 70 256M43 338Q70 254 150 211L115 249L138 238Q104 280 90 326L91 290Z"/>
+<path d="M255 161Q209 231 321 257Q288 229 269 203L277 229Q243 204 255 161M209 184Q161 250 277 284Q352 309 371 357Q314 301 247 302L277 324Q157 283 209 184M161 221Q133 305 233 352L195 310L238 327Q181 272 161 221M325 273Q383 300 414 367L365 318L373 339Z"/>
+</g>
+<path fill="#5082ff" d="M155 130Q219 72 278 101Q226 85 155 130M310 115Q379 119 402 151Q362 119 310 115M78 259L143 200L111 219Z"/>
+<g class="eye"><path fill="#ffe674" d="M232 116Q260 119 279 132Q243 150 232 116Z"/><circle cx="260" cy="124" r="11"/><circle fill="white" cx="266" cy="126" r="2"/></g>
+<g stroke="#ff6936" fill="none" stroke-width="2"><path d="M187 143L158 160M174 145L154 156M181 225Q172 244 180 263M170 240L170 254"/></g>
+</g>
+<path filter="url(#paper)" opacity=".12" d="M0 0H1200V320H0Z"/>
+</svg>
