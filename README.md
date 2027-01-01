@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="raven.svg" width="100%" alt="A blue raven catches a gold star and does a barrel roll">
+  <img src="raven.svg" width="100%" alt="A blue raven catches a gold star">
 </p>
 
 ### Hello, I'm Ismail
